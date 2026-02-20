@@ -1,0 +1,9 @@
+{
+    "require-dev": {
+        "symfony/maker-bundle": "^1.66",
+        "doctrine/doctrine-fixtures-bundle": "^4.3"
+    },
+    "require": {
+        "api-platform/serializer": "^4.2"
+    }
+}
